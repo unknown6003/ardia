@@ -18,6 +18,7 @@ typealias MobileSpace = Space
 typealias MobileBookmark = Bookmark
 typealias MobileTransition = Transition
 typealias MobileSettings = Settings
+typealias MobileIconFace = IconFace
 
 nonisolated func mobileValidate(_ text: String, _ source: MobileUrlSource) throws -> MobileValidatedUrl {
   try validateExternalUrl(text: text, source: source)
@@ -53,4 +54,8 @@ nonisolated func mobileMarkdownLink(title: String, url: String) -> String {
 
 nonisolated func mobileCleanLinkTitle(_ title: String, url: String) -> String {
   cleanLinkTitle(title: title, url: url)
+}
+
+nonisolated func mobileIconFace(_ raw: String) -> MobileIconFace? {
+  iconFace(raw: raw)
 }
